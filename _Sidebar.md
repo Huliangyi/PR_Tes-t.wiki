@@ -1,7 +1,9 @@
-# 用连字符替代路径分隔符
-使用指南-安装步骤.md   → 模拟 /使用指南/安装步骤
-API参考-v2版.md      → 模拟 /API参考/v2版
+## 🔧 工具配置
+- [Jenkins配置](Jenkins-Configuration)
+- [Docker部署](Docker-Deployment)
 
+## 📚 理论指南
+- [CI/CD原理](CI-CD-Theory)
 
 # Sidebar的一级标题
 ## Sidebar的二级标题
